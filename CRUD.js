@@ -41,11 +41,12 @@ function listar() {
             <td>${c.raridade}</td>
             <td>${c.categoriaId}</td>
             <td>${c.colecaoId}</td>
+            <td>${c.imagem}</td>
             <td>
                 <button type="button" onclick="buscarProForm(${c.id})">Alterar</button>
                 <button type="button" onclick="excluir(${c.id})">Deletar</button>
             </td>
-        </tr>`;
+        </tr>;
     });
 
     return retorno;
