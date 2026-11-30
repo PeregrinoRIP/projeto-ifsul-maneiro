@@ -9,7 +9,7 @@ async function carregarDados() {
         if (registros !== null) {
             cartas = registros;
         } else {
-            const resposta = await fetch("data/cartas.json");
+            const resposta = await fetch("./cartas.json");
 
             if (!resposta.ok) {
                 throw new Error("Erro ao carregar cartas.json: " + resposta.status);
