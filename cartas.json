@@ -1,0 +1,31 @@
+{
+  "cartas": [
+    {
+      "id": 1,
+      "nome": "Zera, o Mante",
+      "descricao": "Você pode Invocar este card por Invocação-Ritual com 'Ritual de Zera'.",
+      "ataque": 2800,
+      "defesa": 2300,
+      "raridade": "Super Rare",
+      "imagem": "img/zeraomante.png",
+      "categoriaId": 1,
+      "colecaoId": 1
+    }
+  ],
+  "categorias": [
+    {
+      "id": 1,
+      "nome": "Ritual",
+      "descricao": "Monstros que dependem de condições específicas para Invocação-Ritual.",
+      "atributo": "TREVAS"
+    }
+  ],
+  "colecoes": [
+    {
+      "id": 1,
+      "nome": "Premium Pack",
+      "descricao": "Primeira coleção da série Premium Pack, identificada pelo código PP01.",
+      "ano": 2007
+    }
+  ]
+}
